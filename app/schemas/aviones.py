@@ -6,6 +6,8 @@ class AvionSchema(BaseModel):
   modelo:str
   potencia:str
   clase:str
+  nombre: str
+  image_url: str
 
   @field_validator("matricula")
   def validar_matricula(cls,value):

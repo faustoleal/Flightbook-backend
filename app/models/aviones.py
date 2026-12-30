@@ -1,5 +1,5 @@
 from utils.db import Base
-from sqlalchemy import Column
+from sqlalchemy import Column, String
 from .custom_types import MatriculaType, NotNullableType, ClaseType
 
 class Aviones(Base):
@@ -9,3 +9,5 @@ class Aviones(Base):
   modelo = Column(NotNullableType(), nullable=False)
   potencia = Column(NotNullableType(), nullable=False)
   clase = Column(ClaseType(), nullable=False)
+  nombre = Column(NotNullableType(), nullable=False)
+  image_url = Column(String)
